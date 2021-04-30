@@ -1,7 +1,0 @@
-{
-  "files.watcherExclude": {
-    "lib": true,
-    "dist": true,
-    "dist": true
-  }
-}
